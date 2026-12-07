@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<GlobalVariableEntities>
+   <description>Local Order API and Kafka</description>
+   <name>default</name>
+   <tag />
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description />
+      <initValue>'http://localhost:8080'</initValue>
+      <name>baseUrl</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description />
+      <initValue>'localhost:9092'</initValue>
+      <name>kafkaBootstrapServers</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description />
+      <initValue>'order-created'</initValue>
+      <name>kafkaTopic</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description />
+      <initValue>30</initValue>
+      <name>kafkaTimeoutSeconds</name>
+      <protected>false</protected>
+      <valueType>NUMBER</valueType>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

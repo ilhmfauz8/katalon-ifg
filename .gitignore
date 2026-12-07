@@ -1,0 +1,27 @@
+# Katalon generated files
+.gradle/
+bin/
+Libs/
+Reports/
+output/
+build/
+.classpath
+.project
+.cache/
+.settings/
+console.properties
+# Local dependencies, state and secrets
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+Drivers/*.jar
+infrastructure/.runtime/
+
+!.gitignore
